@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZMSG_API</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message Class for method create Deep Entity</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Deep insert is only implemented for TaskSet</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Missing mandatory PO header fields for create</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>At least one TaskItemSet row is required for create</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Each item requires Material, Plant, Quantity and NetPrice</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>PO does not exist. Create it first, then update.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>No update data provided</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>PO was not created or updated</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Failed to save requester email into ZPO_EMAIL_MAP</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Unhandled backend exception in CREATE_DEEP_ENTITY</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>PO number is required</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>PO not found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG_API</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>PoNumber is required</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
